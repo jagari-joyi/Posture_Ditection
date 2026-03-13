@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "question": "What is the correct sitting posture?",
+    "options": [
+      {
+        "text": "Back straight, shoulders relaxed, feet flat",
+        "isCorrect": true
+      },
+      {
+        "text": "Slouching, head forward",
+        "isCorrect": false
+      },
+      {
+        "text": "Leaning back excessively",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "How often should you take breaks during work?",
+    "options": [
+      {
+        "text": "Never",
+        "isCorrect": false
+      },
+      {
+        "text": "Every hour",
+        "isCorrect": true
+      },
+      {
+        "text": "Only when tired",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "What is the 20-20-20 rule?",
+    "options": [
+      {
+        "text": "Every 20 minutes, look at something 20 feet away for 20 seconds",
+        "isCorrect": true
+      },
+      {
+        "text": "Work for 20 hours straight",
+        "isCorrect": false
+      },
+      {
+        "text": "Take 20 minute breaks",
+        "isCorrect": false
+      }
+    ]
+  }
+]
